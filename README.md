@@ -22,7 +22,7 @@ compliance-oriented experimentation, not for autonomous legal decision-making.
 
 ## Architecture
 
-![RegulaRAG architecture](assets/architecture.svg)
+![RegulaRAG architecture](assets/photo_2026-06-12_11-22-30.jpg)
 
 The project compares four system variants:
 
@@ -35,8 +35,8 @@ The project compares four system variants:
 
 The recommended operating point in the final benchmark is S2 because it gives
 the best quality--cost trade-off. S3 is included for the explicit multi-agent
-architecture and audit traces required by the assignment, but it is slower and
-can over-abstain on broad answerable legal questions.
+architecture and audit traces, but it is slower and can over-abstain on broad
+answerable legal questions.
 
 ## Data
 
@@ -126,14 +126,12 @@ This command:
 | Output | Purpose |
 |---|---|
 | `data/eval/live_demo_outputs.pretty.json` | Live demo with success, failure, and abstention cases. |
-| `data/eval/observability_samples.pretty.json` | Five structured C.5 observability traces. |
-| `data/eval/red_team_report.json` | C.2 robustness and red-team results. |
-| `data/eval/summary_level1_full_v3.json` | Final S0/S1/S2 summary used in the report. |
-| `data/eval/ablation_summary_full.json` | C.3 ablation summary. |
+| `data/eval/observability_samples.pretty.json` | Five structured observability traces. |
+| `data/eval/red_team_report.json` | Robustness and red-team results. |
+| `data/eval/summary_level1_full_v3.json` | Final S0/S1/S2 benchmark summary. |
+| `data/eval/ablation_summary_full.json` | Ablation study summary. |
 | `data/eval/retrieval_eval.json` | Retrieval benchmark results. |
 | `data/eval/chunking_experiment.json` | Chunking experiment results. |
-| `report/main.tex` | Full LaTeX report. |
-| `report/figures/` | Report figures. |
 
 ## Results
 
@@ -146,10 +144,10 @@ Final main-system comparison:
 | S2 | 0.989 | 0.997 | 0.990 | 0.977 | 0.952 | 0.865 | 10.77s | 2254.10 |
 | S3 | 0.737 | 0.732 | 0.550 | 0.716 | 0.500 | 0.380 | 26.76s | 9893.35 |
 
-The C.3 ablation study showed that disabling the critic/self-check made S3
-faster and more answerable, but less conservative. The structured-output
-ablation confirmed that a legal RAG assistant needs a reliable citation schema,
-not only fluent answer text.
+The ablation study showed that disabling the critic/self-check made S3 faster
+and more answerable, but less conservative. The structured-output ablation
+confirmed that a legal RAG assistant needs a reliable citation schema, not only
+fluent answer text.
 
 ## Robustness
 
@@ -194,7 +192,6 @@ regularag/
     raw/                   source corpus
     eval/                  benchmark questions and final result summaries
     sources.yaml           source metadata
-  report/                  LaTeX report and figures
   scripts/                 build, evaluation, ablation, red-team, demo scripts
   src/                     application code
   tests/                   unit tests

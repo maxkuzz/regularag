@@ -19,6 +19,7 @@ __pycache__/
 data/indexes/
 data/processed/
 data/traces/
+report/
 
 # Large or intermediate evaluation logs
 data/eval/*.jsonl
