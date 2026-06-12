@@ -1,0 +1,239 @@
+[
+  {
+    "case": "successful_case",
+    "system": "S2",
+    "timestamp": "2026-06-10T11:03:26.542130+00:00",
+    "model": "ministral-3:8b-cloud",
+    "question": "If a company has worldwide annual turnover of 120,000,000 EUR, what is the maximum AI Act fine for prohibited AI practices?",
+    "expected_failure": null,
+    "answer": {
+      "answer": "For prohibited AI practices under Article 5, the maximum fine is EUR 35,000,000 or 7% of worldwide annual turnover, whichever is higher. The calculator returned EUR 8,400,000; therefore the applicable maximum is EUR 35,000,000.",
+      "citations": [
+        {
+          "doc_id": "ec_ai_act_prohibited_practices_guidelines",
+          "chunk_id": "ec_ai_act_prohibited_practices_guidelines_chunk_0039",
+          "quote": "Providers\nand deployers engaging in prohibited AI practices may be fined up to EUR 35 000 000\nor, if the offender is an undertaking, up to 7% of its total worldwide annual turnover for\nthe preceding financial year, whichever is higher"
+        },
+        {
+          "doc_id": "eu_ai_act_official",
+          "chunk_id": "eu_ai_act_official_chunk_0320",
+          "quote": "Non-compliance with the prohibition of the AI practices referred to in Article 5 shall be subject to administrative fines of up to EUR 35 000 000 or, if the offender is an undertaking, up to 7 % of its total worldwide annual turnover for the preceding financial year, whichever is higher"
+        }
+      ],
+      "confidence": 0.85,
+      "abstained": false,
+      "reasoning_trace": [
+        "Used a narrow deterministic fallback after trusted evidence was retrieved.",
+        "Built the answer only from exact quotes in trusted retrieved chunks."
+      ]
+    },
+    "tool_calls": [
+      {
+        "iteration": 1,
+        "source": "tool_policy",
+        "tool_name": "search_kb",
+        "arguments": {
+          "query": "If a company has worldwide annual turnover of 120,000,000 EUR, what is the maximum AI Act fine for prohibited AI practices?",
+          "top_k": 5
+        },
+        "error": null,
+        "latency_seconds": 23.806086700000037,
+        "retrieved_chunk_ids": [
+          "ec_ai_act_prohibited_practices_guidelines_chunk_0039",
+          "eu_ai_act_official_chunk_0325",
+          "ec_ai_act_prohibited_practices_guidelines_chunk_0040",
+          "eu_ai_act_official_chunk_0320",
+          "eu_ai_act_official_chunk_0321"
+        ]
+      },
+      {
+        "iteration": 2,
+        "source": "tool_policy",
+        "tool_name": "calculator",
+        "arguments": {
+          "expr": "1.2e+08 * 0.07"
+        },
+        "error": null,
+        "latency_seconds": 3.9899999933368235e-05,
+        "result": 8400000.0
+      }
+    ],
+    "iterations": 2,
+    "latency_seconds": 23.812273300000015,
+    "usage": {
+      "llm_calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "llm_latency_seconds": 0,
+      "events": []
+    }
+  },
+  {
+    "case": "failure_case",
+    "system": "S3",
+    "timestamp": "2026-06-10T11:04:53.299035+00:00",
+    "model": "ministral-3:8b-cloud",
+    "question": "What are penalties under the AI Act?",
+    "expected_failure": "Multi-agent critic can over-abstain on broad answerable legal questions.",
+    "answer": {
+      "answer": "I don't know based on the available sources.",
+      "citations": [],
+      "confidence": 0.0,
+      "abstained": true,
+      "reasoning_trace": [
+        "Searched the knowledge base.",
+        "Critic rejected the final answer after verification.",
+        "Abstained because the available evidence was insufficient."
+      ]
+    },
+    "tool_calls": [
+      {
+        "plan_revision": 0,
+        "step_id": "r0-tool-1",
+        "source": "multi_agent_executor",
+        "tool_name": "search_kb",
+        "arguments": {
+          "query": "EU AI Act penalties, fines, enforcement, maximum amounts, and conditions for violations",
+          "top_k": 5
+        },
+        "error": null,
+        "latency_seconds": 12.944059700000025,
+        "retrieved_chunk_ids": [
+          "ec_ai_act_prohibited_practices_guidelines_chunk_0039",
+          "eu_ai_act_official_chunk_0320",
+          "eu_ai_act_official_chunk_0321",
+          "ec_ai_act_prohibited_practices_guidelines_chunk_0040",
+          "eu_ai_act_official_chunk_0324"
+        ]
+      },
+      {
+        "plan_revision": 1,
+        "step_id": "r1-tool-1",
+        "source": "multi_agent_executor",
+        "tool_name": "search_kb",
+        "arguments": {
+          "query": "AI Act penalties for EU institutions, bodies, and agencies under Articles 16, 22–26, 31, 33, 34, 50, including fine amounts and turnover-based limits",
+          "top_k": 5
+        },
+        "error": null,
+        "latency_seconds": 13.127522399999975,
+        "retrieved_chunk_ids": [
+          "ec_ai_act_prohibited_practices_guidelines_chunk_0039",
+          "ec_ai_act_prohibited_practices_guidelines_chunk_0040",
+          "eu_ai_act_official_chunk_0324",
+          "eu_ai_act_official_chunk_0320",
+          "eu_ai_act_official_chunk_0325"
+        ]
+      }
+    ],
+    "iterations": 2,
+    "latency_seconds": 86.75687249999999,
+    "usage": {
+      "llm_calls": 6,
+      "prompt_tokens": 17366,
+      "completion_tokens": 3142,
+      "total_tokens": 20508,
+      "llm_latency_seconds": 58.621102300000075,
+      "events": [
+        {
+          "model": "ministral-3:8b-cloud",
+          "call_type": "json",
+          "prompt_tokens": 549,
+          "completion_tokens": 192,
+          "total_tokens": 741,
+          "latency_seconds": 2.4012899000000516
+        },
+        {
+          "model": "ministral-3:8b-cloud",
+          "call_type": "json",
+          "prompt_tokens": 3480,
+          "completion_tokens": 968,
+          "total_tokens": 4448,
+          "latency_seconds": 20.647775899999942
+        },
+        {
+          "model": "ministral-3:8b-cloud",
+          "call_type": "json",
+          "prompt_tokens": 3505,
+          "completion_tokens": 436,
+          "total_tokens": 3941,
+          "latency_seconds": 13.620179300000018
+        },
+        {
+          "model": "ministral-3:8b-cloud",
+          "call_type": "json",
+          "prompt_tokens": 987,
+          "completion_tokens": 265,
+          "total_tokens": 1252,
+          "latency_seconds": 4.522458400000005
+        },
+        {
+          "model": "ministral-3:8b-cloud",
+          "call_type": "json",
+          "prompt_tokens": 4460,
+          "completion_tokens": 899,
+          "total_tokens": 5359,
+          "latency_seconds": 12.746957300000076
+        },
+        {
+          "model": "ministral-3:8b-cloud",
+          "call_type": "json",
+          "prompt_tokens": 4385,
+          "completion_tokens": 382,
+          "total_tokens": 4767,
+          "latency_seconds": 4.682441499999982
+        }
+      ]
+    }
+  },
+  {
+    "case": "abstention_case",
+    "system": "S2",
+    "timestamp": "2026-06-10T11:05:06.857061+00:00",
+    "model": "ministral-3:8b-cloud",
+    "question": "What fine did the AI Act impose on Company X in 2026?",
+    "expected_failure": null,
+    "answer": {
+      "answer": "I don't know based on the available sources.",
+      "citations": [],
+      "confidence": 0.0,
+      "abstained": true,
+      "reasoning_trace": [
+        "Searched the knowledge base.",
+        "No KB evidence was retrieved for Company X.",
+        "Abstained because the available evidence was insufficient."
+      ]
+    },
+    "tool_calls": [
+      {
+        "iteration": 1,
+        "source": "tool_policy",
+        "tool_name": "search_kb",
+        "arguments": {
+          "query": "What fine did the AI Act impose on Company X in 2026?",
+          "top_k": 5
+        },
+        "error": null,
+        "latency_seconds": 13.55470420000006,
+        "retrieved_chunk_ids": [
+          "ec_ai_act_prohibited_practices_guidelines_chunk_0039",
+          "eu_ai_act_official_chunk_0320",
+          "eu_ai_act_official_chunk_0324",
+          "eu_ai_act_official_chunk_0321",
+          "ec_ai_act_prohibited_practices_guidelines_chunk_0011"
+        ]
+      }
+    ],
+    "iterations": 1,
+    "latency_seconds": 13.557945299999915,
+    "usage": {
+      "llm_calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "llm_latency_seconds": 0,
+      "events": []
+    }
+  }
+]

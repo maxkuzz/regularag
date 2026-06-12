@@ -1,0 +1,17 @@
+{
+  "generated_from": "C:\\Users\\maxim\\PyCharmMiscProject\\regularag\\data\\eval\\observability_raw.jsonl",
+  "sample_count": 5,
+  "output_path": "C:\\Users\\maxim\\PyCharmMiscProject\\regularag\\data\\eval\\observability_samples.jsonl",
+  "pretty_output_path": "C:\\Users\\maxim\\PyCharmMiscProject\\regularag\\data\\eval\\observability_samples.pretty.json",
+  "includes": [
+    "timestamps",
+    "answer_model",
+    "judge_model",
+    "token_usage",
+    "tool_calls",
+    "retrieved_chunk_ids",
+    "final_json_answer",
+    "judge_scores",
+    "state_trace"
+  ]
+}

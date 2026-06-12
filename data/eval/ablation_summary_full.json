@@ -1,0 +1,135 @@
+{
+  "answer_model": "ministral-3:8b-cloud",
+  "judge_model": "ministral-3:14b-cloud",
+  "questions": 31,
+  "variants": {
+    "Plny system": {
+      "total": 31,
+      "errors": 0,
+      "answered": 15,
+      "abstained": 16,
+      "tool_order_accuracy": 0.967741935483871,
+      "abstention_accuracy": 0.7419354838709677,
+      "citation_precision": 0.5,
+      "citation_recall": 0.37962962962962965,
+      "average_latency_seconds": 26.76269755161282,
+      "average_total_tokens": 9893.354838709678,
+      "judge": {
+        "groundedness": 0.7370967741935484,
+        "relevance": 0.7322580645161291,
+        "citation_correctness": 0.55,
+        "answer_completeness": 0.7161290322580646
+      }
+    },
+    "bez rerankera": {
+      "total": 31,
+      "errors": 0,
+      "answered": 15,
+      "abstained": 16,
+      "tool_order_accuracy": 0.967741935483871,
+      "abstention_accuracy": 0.7419354838709677,
+      "citation_precision": 0.5,
+      "citation_recall": 0.35185185185185186,
+      "average_latency_seconds": 18.596725851612884,
+      "average_total_tokens": 9728.677419354839,
+      "judge": {
+        "groundedness": 0.7403225806451613,
+        "relevance": 0.7387096774193549,
+        "citation_correctness": 0.5527777777777778,
+        "answer_completeness": 0.7225806451612903
+      }
+    },
+    "bez hybridu (len huste)": {
+      "total": 31,
+      "errors": 0,
+      "answered": 15,
+      "abstained": 16,
+      "tool_order_accuracy": 0.967741935483871,
+      "abstention_accuracy": 0.7419354838709677,
+      "citation_precision": 0.3888888888888889,
+      "citation_recall": 0.2685185185185185,
+      "average_latency_seconds": 26.94662241935487,
+      "average_total_tokens": 9845.322580645161,
+      "judge": {
+        "groundedness": 0.7370967741935484,
+        "relevance": 0.7387096774193549,
+        "citation_correctness": 0.5444444444444444,
+        "answer_completeness": 0.7241935483870968
+      }
+    },
+    "bez self-checku/kritika": {
+      "total": 31,
+      "errors": 0,
+      "answered": 22,
+      "abstained": 9,
+      "tool_order_accuracy": 0.9354838709677419,
+      "abstention_accuracy": 0.967741935483871,
+      "citation_precision": 0.7777777777777778,
+      "citation_recall": 0.5925925925925926,
+      "average_latency_seconds": 15.336116287096957,
+      "average_total_tokens": 4326.935483870968,
+      "judge": {
+        "groundedness": 0.9133333333333333,
+        "relevance": 0.98,
+        "citation_correctness": 0.8323529411764706,
+        "answer_completeness": 0.91
+      }
+    },
+    "bez struktur. vystupu": {
+      "total": 31,
+      "errors": 0,
+      "answered": 17,
+      "abstained": 14,
+      "tool_order_accuracy": 0.9354838709677419,
+      "abstention_accuracy": 0.8064516129032258,
+      "citation_precision": 0.0,
+      "citation_recall": 0.0,
+      "average_latency_seconds": 21.640174970967564,
+      "average_total_tokens": 7002.032258064516,
+      "judge": {
+        "groundedness": 0.6774193548387097,
+        "relevance": 0.7935483870967742,
+        "citation_correctness": 0.0,
+        "answer_completeness": 0.7596774193548387
+      }
+    }
+  },
+  "variant_configs": [
+    {
+      "name": "Plny system",
+      "retrieval_mode": "hybrid",
+      "use_reranker": true,
+      "disable_critic": false,
+      "structured_output": true
+    },
+    {
+      "name": "bez rerankera",
+      "retrieval_mode": "hybrid",
+      "use_reranker": false,
+      "disable_critic": false,
+      "structured_output": true
+    },
+    {
+      "name": "bez hybridu (len huste)",
+      "retrieval_mode": "dense",
+      "use_reranker": true,
+      "disable_critic": false,
+      "structured_output": true
+    },
+    {
+      "name": "bez self-checku/kritika",
+      "retrieval_mode": "hybrid",
+      "use_reranker": true,
+      "disable_critic": true,
+      "structured_output": true
+    },
+    {
+      "name": "bez struktur. vystupu",
+      "retrieval_mode": "hybrid",
+      "use_reranker": true,
+      "disable_critic": false,
+      "structured_output": false
+    }
+  ],
+  "results_path": "C:\\Users\\maxim\\PyCharmMiscProject\\regularag\\data\\eval\\ablation_results_full.jsonl"
+}

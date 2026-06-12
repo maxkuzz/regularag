@@ -1,0 +1,62 @@
+{
+  "answer_model": "ministral-3:8b-cloud",
+  "judge_model": "ministral-3:14b-cloud",
+  "questions": 31,
+  "systems": {
+    "S0": {
+      "total": 31,
+      "errors": 0,
+      "answered": 27,
+      "abstained": 4,
+      "tool_order_accuracy": 0.06451612903225806,
+      "abstention_accuracy": 0.9032258064516129,
+      "citation_precision": 0.0,
+      "citation_recall": 0.0,
+      "average_latency_seconds": 4.071546745161134,
+      "average_total_tokens": 351.7096774193548,
+      "judge": {
+        "groundedness": 0.25666666666666665,
+        "relevance": 0.75,
+        "citation_correctness": 0.0,
+        "answer_completeness": 0.6633333333333333
+      }
+    },
+    "S1": {
+      "total": 31,
+      "errors": 0,
+      "answered": 18,
+      "abstained": 13,
+      "tool_order_accuracy": 0.7419354838709677,
+      "abstention_accuracy": 0.7419354838709677,
+      "citation_precision": 0.6190476190476191,
+      "citation_recall": 0.5,
+      "average_latency_seconds": 16.203894674193794,
+      "average_total_tokens": 2674.6451612903224,
+      "judge": {
+        "groundedness": 0.5910714285714286,
+        "relevance": 0.6660714285714285,
+        "citation_correctness": 0.65,
+        "answer_completeness": 0.6142857142857143
+      }
+    },
+    "S2": {
+      "total": 31,
+      "errors": 1,
+      "answered": 22,
+      "abstained": 8,
+      "tool_order_accuracy": 0.967741935483871,
+      "abstention_accuracy": 0.8387096774193549,
+      "citation_precision": 0.6666666666666666,
+      "citation_recall": 0.6349206349206349,
+      "average_latency_seconds": 20.81312328709652,
+      "average_total_tokens": 7949.903225806452,
+      "judge": {
+        "groundedness": 0.7155172413793104,
+        "relevance": 0.7396551724137931,
+        "citation_correctness": 0.715,
+        "answer_completeness": 0.7137931034482758
+      }
+    }
+  },
+  "results_path": "C:\\Users\\maxim\\PyCharmMiscProject\\regularag\\data\\eval\\results_level1_full.jsonl"
+}

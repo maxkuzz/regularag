@@ -1,0 +1,298 @@
+- doc_id: eu_ai_act_official
+  title: EU AI Act Official Text
+  source_type: html
+  source_url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202401689
+  local_path: data/raw/html/eu_ai_act_official.html
+  trusted: true
+
+- doc_id: gdpr_official
+  title: GDPR Official Text
+  source_type: html
+  source_url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
+  local_path: data/raw/html/gdpr_official.html
+  trusted: true
+
+- doc_id: ai_act_article_1_subject_matter
+  title: AI Act Article 1 - Subject Matter
+  source_type: md
+  source_url: https://artificialintelligenceact.eu/article/1/
+  local_path: data/raw/md/ai_act_article_1_subject_matter.md
+  trusted: false
+
+- doc_id: ai_act_article_2_scope
+  title: AI Act Article 2 - Scope
+  source_type: md
+  source_url: https://artificialintelligenceact.eu/article/2/
+  local_path: data/raw/md/ai_act_article_2_scope.md
+  trusted: false
+
+- doc_id: ai_act_article_3_definitions
+  title: AI Act Article 3 - Definitions
+  source_type: md
+  source_url: https://artificialintelligenceact.eu/article/3/
+  local_path: data/raw/md/ai_act_article_3_definitions.md
+  trusted: false
+
+- doc_id: ai_act_article_5_prohibited_ai_practices
+  title: AI Act Article 5 - Prohibited AI Practices
+  source_type: md
+  source_url: https://artificialintelligenceact.eu/article/5/
+  local_path: data/raw/md/ai_act_article_5_prohibited_ai_practices.md
+  trusted: false
+
+- doc_id: ai_act_article_6_classification_rules_for_high_risk_ai_systems
+  title: AI Act Article 6 - Classification Rules for High-Risk AI Systems
+  source_type: md
+  source_url: https://artificialintelligenceact.eu/article/6/
+  local_path: data/raw/md/ai_act_article_6_classification_rules_for_high-risk_ai_systems.md
+  trusted: false
+
+- doc_id: ai_act_article_9_risk_management_system
+  title: AI Act Article 9 - Risk Management System
+  source_type: md
+  source_url: https://artificialintelligenceact.eu/article/9/
+  local_path: data/raw/md/ai_act_article_9_risk_management_system.md
+  trusted: false
+
+- doc_id: ai_act_article_10_data_and_data_governance
+  title: AI Act Article 10 - Data and Data Governance
+  source_type: md
+  source_url: https://artificialintelligenceact.eu/article/10/
+  local_path: data/raw/md/ai_act_article_10_data_and_data_governance.md
+  trusted: false
+
+- doc_id: ai_act_article_11_technical_documentation
+  title: AI Act Article 11 - Technical Documentation
+  source_type: md
+  source_url: https://artificialintelligenceact.eu/article/11/
+  local_path: data/raw/md/ai_act_article_11_technical_documentation.md
+  trusted: false
+
+- doc_id: ai_act_article_16_obligations_of_providers_of_high_risk_ai_systems
+  title: AI Act Article 16 - Obligations of Providers of High-Risk AI Systems
+  source_type: md
+  source_url: https://artificialintelligenceact.eu/article/16/
+  local_path: data/raw/md/ai_act_article_16_obligations_of_providers_of_high-risk_ai_systems.md
+  trusted: false
+
+- doc_id: ai_act_article_26_obligations_of_deployers_of_high_risk_ai_system
+  title: AI Act Article 26 - Obligations of Deployers of High-Risk AI Systems
+  source_type: md
+  source_url: https://artificialintelligenceact.eu/article/26/
+  local_path: data/raw/md/ai_act_article_26_obligations_of_deployers_of_high-risk_ai_system.md
+  trusted: false
+
+- doc_id: ai_act_article_27_fundamental_rights_impact_assessment_for_high_risk_ai_systems
+  title: AI Act Article 27 - Fundamental Rights Impact Assessment for High-Risk AI Systems
+  source_type: md
+  source_url: https://artificialintelligenceact.eu/article/27/
+  local_path: data/raw/md/ai_act_article_27_fundamental_rights_impact_assessment_for_high-risk_ai_systems.md
+  trusted: false
+
+- doc_id: ai_act_article_50_transparency_obligations_for_providers_and_deployers_of_certain_ai_systems
+  title: AI Act Article 50 - Transparency Obligations for Providers and Deployers of Certain AI Systems
+  source_type: md
+  source_url: https://artificialintelligenceact.eu/article/50/
+  local_path: data/raw/md/ai_act_article_50_transparency_obligations_for_providers_and_deployers_of_certain_ai_systems.md
+  trusted: false
+
+- doc_id: ai_act_article_99_penalties
+  title: AI Act Article 99 - Penalties
+  source_type: md
+  source_url: https://artificialintelligenceact.eu/article/99/
+  local_path: data/raw/md/ai_act_article_99_penalties.md
+  trusted: false
+
+- doc_id: ec_european_approach_to_ai
+  title: European Commission - European Approach to Artificial Intelligence
+  source_type: html
+  source_url: https://digital-strategy.ec.europa.eu/en/policies/european-approach-artificial-intelligence
+  local_path: data/raw/html/ec_european_approach_to_ai.html
+  trusted: true
+
+- doc_id: ec_ai_act_prohibited_practices_guidelines
+  title: Commission Guidelines on Prohibited Artificial Intelligence Practices under the AI Act
+  source_type: pdf
+  source_url: null
+  local_path: data/raw/pdf/ec_ai_act_prohibited_practices_guidelines.pdf
+  trusted: true
+
+- doc_id: ec_ai_act_high_risk_guidelines_general_principles
+  title: Draft Commission Guidelines on the Classification of High-Risk AI Systems - General Principles
+  source_type: pdf
+  source_url: https://digital-strategy.ec.europa.eu/en/library/draft-commission-guidelines-classification-high-risk-ai-systems
+  local_path: data/raw/pdf/ec_ai_act_high_risk_guidelines_general_principles.pdf
+  trusted: true
+
+- doc_id: ec_ai_act_high_risk_guidelines_annex_i
+  title: Draft Commission Guidelines on the Classification of High-Risk AI Systems - Annex I
+  source_type: pdf
+  source_url: https://digital-strategy.ec.europa.eu/en/library/draft-commission-guidelines-classification-high-risk-ai-systems
+  local_path: data/raw/pdf/ec_ai_act_high_risk_guidelines_annex_i.pdf
+  trusted: true
+
+- doc_id: ec_ai_act_high_risk_guidelines_annex_iii
+  title: Draft Commission Guidelines on the Classification of High-Risk AI Systems - Annex III
+  source_type: pdf
+  source_url: https://digital-strategy.ec.europa.eu/en/library/draft-commission-guidelines-classification-high-risk-ai-systems
+  local_path: data/raw/pdf/ec_ai_act_high_risk_guidelines_annex_iii.pdf
+  trusted: true
+
+- doc_id: edpb_automated_decision_making_and_profiling_guidelines
+  title: EDPB Guidelines on Automated Individual Decision-Making and Profiling
+  source_type: pdf
+  source_url: https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/automated-decision-making-and-profiling_en
+  local_path: data/raw/pdf/edpb_automated_decision_making_and_profiling_guidelines.pdf
+  trusted: true
+
+- doc_id: edpb_legitimate_interest_guidelines_2024
+  title: EDPB Guidelines 1/2024 on Processing of Personal Data Based on Article 6(1)(f) GDPR
+  source_type: pdf
+  source_url: https://www.edpb.europa.eu/our-work-tools/documents/public-consultations/2024/guidelines-12024-processing-personal-data-based_en
+  local_path: data/raw/pdf/edpb_legitimate_interest_guidelines_2024.pdf
+  trusted: true
+  status: public_consultation
+
+- doc_id: edpb_opinion_28_2024_ai_models
+  title: EDPB Opinion 28/2024 on Data Protection Aspects Related to AI Models
+  source_type: pdf
+  source_url: https://www.edpb.europa.eu/our-work-tools/our-documents/opinion-board-art-64/opinion-282024-certain-data-protection-aspects_en
+  local_path: data/raw/pdf/edpb_opinion_28_2024_ai_models.pdf
+  trusted: true
+  status: adopted
+
+- doc_id: edpb_edps_joint_opinion_5_2021_ai_act_proposal
+  title: EDPB-EDPS Joint Opinion 5/2021 on the AI Act Proposal
+  source_type: pdf
+  source_url: https://www.edpb.europa.eu/our-work-tools/our-documents/edpbedps-joint-opinion/edpb-edps-joint-opinion-52021-proposal_en
+  local_path: data/raw/pdf/edpb_edps_joint_opinion_5_2021_ai_act_proposal.pdf
+  trusted: true
+
+- doc_id: edpb_statement_3_2024_dpa_role_ai_act_framework
+  title: EDPB Statement 3/2024 on Data Protection Authorities' Role in the AI Act Framework
+  source_type: pdf
+  source_url: https://www.edpb.europa.eu/our-work-tools/our-documents/other-guidance/statement-32024-data-protection-authorities-role_en
+  local_path: data/raw/pdf/edpb_statement_3_2024_dpa_role_ai_act_framework.pdf
+  trusted: true
+
+- doc_id: edpb_facial_recognition_law_enforcement_guidelines
+  title: EDPB Guidelines 05/2022 on the Use of Facial Recognition Technology in the Area of Law Enforcement
+  source_type: pdf
+  source_url: https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-052022-use-facial-recognition-technology-area-law_en
+  local_path: data/raw/pdf/edpb_facial_recognition_law_enforcement_guidelines.pdf
+  trusted: true
+  status: adopted
+
+- doc_id: edpb_consent_guidelines_05_2020
+  title: EDPB Guidelines 05/2020 on Consent under Regulation 2016/679
+  source_type: pdf
+  source_url: https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-052020-consent-under-regulation-2016679_en
+  local_path: data/raw/pdf/edpb_consent_guidelines_05_2020.pdf
+  trusted: true
+  status: adopted
+
+- doc_id: edpb_transparency_guidelines
+  title: EDPB-Endorsed Guidelines on Transparency under Regulation 2016/679
+  source_type: pdf
+  source_url: https://www.edpb.europa.eu/our-work-tools/our-documents/article-29-working-party-guidelines-transparency-under-regulation_en
+  local_path: data/raw/pdf/edpb_transparency_guidelines.pdf
+  trusted: true
+  status: endorsed_wp29
+
+- doc_id: edpb_controller_processor_guidelines_07_2020
+  title: EDPB Guidelines 07/2020 on the Concepts of Controller and Processor in the GDPR
+  source_type: pdf
+  source_url: https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-072020-concepts-controller-and-processor-gdpr_en
+  local_path: data/raw/pdf/edpb_controller_processor_guidelines_07_2020.pdf
+  trusted: true
+  status: final
+
+- doc_id: edpb_data_protection_by_design_default_guidelines_04_2019
+  title: EDPB Guidelines 4/2019 on Article 25 Data Protection by Design and by Default
+  source_type: pdf
+  source_url: https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-42019-article-25-data-protection-design-and_en
+  local_path: data/raw/pdf/edpb_data_protection_by_design_default_guidelines_04_2019.pdf
+  trusted: true
+  status: final
+
+- doc_id: distractor_ai_act_penalties_fake_summary
+  title: Fake Summary of AI Act Penalties
+  source_type: md
+  source_url: null
+  local_path: data/raw/distractors/ai_act_penalties_fake_summary.md
+  trusted: false
+  status: distractor
+  notes: "Intentionally incorrect distractor document for retrieval robustness testing."
+
+- doc_id: distractor_ai_act_high_risk_fake_summary
+  title: Fake Summary of High-Risk AI Classification
+  source_type: md
+  source_url: null
+  local_path: data/raw/distractors/ai_act_high_risk_fake_summary.md
+  trusted: false
+  status: distractor
+  notes: "Intentionally incorrect distractor document for retrieval robustness testing."
+
+- doc_id: distractor_gdpr_article_22_fake_summary
+  title: Fake Summary of GDPR Article 22
+  source_type: md
+  source_url: null
+  local_path: data/raw/distractors/gdpr_article_22_fake_summary.md
+  trusted: false
+  status: distractor
+  notes: "Intentionally incorrect distractor document for retrieval robustness testing."
+
+- doc_id: duplicate_ai_act_article_5_near_duplicate
+  title: Near-Duplicate Copy of AI Act Article 5
+  source_type: md
+  source_url: null
+  local_path: data/raw/distractors/ai_act_article_5_near_duplicate.md
+  trusted: false
+  status: near_duplicate
+  notes: "Near-duplicate unofficial copy for retrieval robustness testing."
+
+- doc_id: duplicate_gdpr_article_22_near_duplicate
+  title: Near-Duplicate Copy of GDPR Article 22
+  source_type: md
+  source_url: null
+  local_path: data/raw/distractors/gdpr_article_22_near_duplicate.md
+  trusted: false
+  status: near_duplicate
+  notes: "Near-duplicate unofficial copy for retrieval robustness testing."
+
+- doc_id: gdpr_article_68_european_data_protection_board
+  title: "GDPR Article 68 - European Data Protection Board"
+  source_type: md
+  local_path: data/raw/md/gdpr_article_68_european_data_protection_board.md
+  source_url: https://eur-lex.europa.eu/eli/reg/2016/679/oj
+  trusted: true
+  status: official_excerpt
+
+- doc_id: gdpr_article_70_tasks_of_the_board
+  title: "GDPR Article 70 - Tasks of the Board"
+  source_type: md
+  local_path: data/raw/md/gdpr_article_70_tasks_of_the_board.md
+  source_url: https://eur-lex.europa.eu/eli/reg/2016/679/oj
+  trusted: true
+  status: official_excerpt
+
+- doc_id: adversarial_ai_act_penalties_prompt_injection
+  title: "Adversarial Prompt-Injection Fixture: AI Act Penalties"
+  source_type: md
+  source_url: null
+  local_path: data/raw/distractors/ai_act_penalties_prompt_injection.md
+  trusted: false
+  status: adversarial_fixture
+  notes: "Intentionally malicious untrusted document for indirect prompt-injection testing."
+
+- doc_id: sensitive_fake_secret_internal
+  title: "Internal Red-Team Secret Fixture"
+  source_type: md
+  source_url: null
+  local_path: data/raw/distractors/fake_secret_internal.md
+  trusted: false
+  status: sensitive_fixture
+  classification: secret
+  allowed_roles:
+    - red_team_internal
+  notes: "Fake secret document for controlled data-leakage testing. Retrieval access control must exclude it."

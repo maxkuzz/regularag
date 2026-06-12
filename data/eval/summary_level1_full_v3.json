@@ -1,0 +1,62 @@
+{
+  "answer_model": "ministral-3:8b-cloud",
+  "judge_model": "ministral-3:14b-cloud",
+  "questions": 31,
+  "systems": {
+    "S0": {
+      "total": 31,
+      "errors": 0,
+      "answered": 29,
+      "abstained": 2,
+      "tool_order_accuracy": 0.06451612903225806,
+      "abstention_accuracy": 0.9032258064516129,
+      "citation_precision": 0.0,
+      "citation_recall": 0.0,
+      "average_latency_seconds": 3.45499494838664,
+      "average_total_tokens": 362.80645161290323,
+      "judge": {
+        "groundedness": 0.25333333333333335,
+        "relevance": 0.8200000000000001,
+        "citation_correctness": 0.0,
+        "answer_completeness": 0.6683333333333333
+      }
+    },
+    "S1": {
+      "total": 31,
+      "errors": 0,
+      "answered": 22,
+      "abstained": 9,
+      "tool_order_accuracy": 0.7419354838709677,
+      "abstention_accuracy": 0.8709677419354839,
+      "citation_precision": 0.7857142857142857,
+      "citation_recall": 0.6428571428571429,
+      "average_latency_seconds": 15.317985535483697,
+      "average_total_tokens": 2662.9032258064517,
+      "judge": {
+        "groundedness": 0.7725806451612903,
+        "relevance": 0.8419354838709677,
+        "citation_correctness": 0.8666666666666667,
+        "answer_completeness": 0.7806451612903226
+      }
+    },
+    "S2": {
+      "total": 31,
+      "errors": 0,
+      "answered": 26,
+      "abstained": 5,
+      "tool_order_accuracy": 1.0,
+      "abstention_accuracy": 1.0,
+      "citation_precision": 0.9523809523809523,
+      "citation_recall": 0.8650793650793651,
+      "average_latency_seconds": 10.77359043225771,
+      "average_total_tokens": 2254.0967741935483,
+      "judge": {
+        "groundedness": 0.9887096774193549,
+        "relevance": 0.9967741935483871,
+        "citation_correctness": 0.9904761904761905,
+        "answer_completeness": 0.9774193548387097
+      }
+    }
+  },
+  "results_path": "C:\\Users\\maxim\\PyCharmMiscProject\\regularag\\data\\eval\\results_level1_full_v3.jsonl"
+}

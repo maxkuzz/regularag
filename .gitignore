@@ -1,0 +1,51 @@
+# Secrets and local configuration
+.env
+
+# Virtual environments
+.venv/
+.venv_check/
+
+# Python cache
+__pycache__/
+*/__pycache__/
+*.pyc
+
+# OS / editor files
+.DS_Store
+.idea/
+.vscode/
+
+# Generated retrieval artifacts
+data/indexes/
+data/processed/
+data/traces/
+
+# Large or intermediate evaluation logs
+data/eval/*.jsonl
+!data/eval/questions.jsonl
+
+data/eval/results_*.jsonl
+data/eval/ablation_results_*.jsonl
+data/eval/observability_raw*.json*
+data/eval/*smoke*.json
+data/eval/summary_3x3_*.json
+data/eval/summary_c1_*.json
+data/eval/summary_fix_smoke.json
+data/eval/summary_s2*.json
+data/eval/results_s2*.jsonl
+data/eval/ablation_summary_limit3.json
+data/eval/summary_level1.json
+data/eval/summary_level1_full_v2.json
+data/eval/manual_judge_review_template.csv
+report/figures/ablation_cost_latency.pdf
+
+# Keep final readable reports/results
+!data/eval/live_demo_outputs.pretty.json
+!data/eval/observability_samples.pretty.json
+!data/eval/observability_summary.json
+!data/eval/red_team_report.json
+!data/eval/summary_level1_full_v3.json
+!data/eval/summary_level1_full.json
+!data/eval/ablation_summary_full.json
+!data/eval/retrieval_eval.json
+!data/eval/chunking_experiment.json

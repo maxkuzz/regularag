@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="640" viewBox="0 0 1180 640">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#334155"/>
+    </marker>
+    <style>
+      .box { fill: #f8fafc; stroke: #334155; stroke-width: 2; rx: 14; }
+      .role { fill: #e0f2fe; stroke: #0369a1; stroke-width: 2; rx: 14; }
+      .terminal { fill: #dcfce7; stroke: #15803d; stroke-width: 2; rx: 14; }
+      .abstain { fill: #fee2e2; stroke: #b91c1c; stroke-width: 2; rx: 14; }
+      .line { fill: none; stroke: #334155; stroke-width: 2; marker-end: url(#arrow); }
+      .label { font: 16px Arial, sans-serif; fill: #0f172a; text-anchor: middle; dominant-baseline: middle; }
+      .small { font: 14px Arial, sans-serif; fill: #334155; text-anchor: middle; }
+      .title { font: bold 24px Arial, sans-serif; fill: #0f172a; text-anchor: middle; }
+    </style>
+  </defs>
+  <text x="590" y="36" class="title">RegulaRAG S3: Planner - Executor - Critic State Machine</text>
+  <rect x="40" y="110" width="150" height="64" class="box"/>
+  <text x="115" y="142" class="label">RECEIVED</text>
+  <rect x="245" y="110" width="160" height="64" class="role"/>
+  <text x="325" y="132" class="label">PLANNING</text>
+  <text x="325" y="156" class="small">typed plan + budget</text>
+  <rect x="470" y="110" width="160" height="64" class="role"/>
+  <text x="550" y="132" class="label">EXECUTING</text>
+  <text x="550" y="156" class="small">structured results</text>
+  <rect x="695" y="110" width="160" height="64" class="box"/>
+  <text x="775" y="142" class="label">DRAFTING</text>
+  <rect x="920" y="110" width="190" height="64" class="role"/>
+  <text x="1015" y="132" class="label">CRITIC REVIEW</text>
+  <text x="1015" y="156" class="small">independent check</text>
+  <rect x="920" y="290" width="190" height="64" class="terminal"/>
+  <text x="1015" y="322" class="label">COMPLETED</text>
+  <rect x="470" y="290" width="160" height="64" class="box"/>
+  <text x="550" y="322" class="label">REPLANNING</text>
+  <rect x="695" y="475" width="160" height="64" class="abstain"/>
+  <text x="775" y="507" class="label">ABSTAINED</text>
+  <path d="M190 142 H245" class="line"/>
+  <path d="M405 142 H470" class="line"/>
+  <path d="M630 142 H695" class="line"/>
+  <path d="M855 142 H920" class="line"/>
+  <path d="M1015 174 V290" class="line"/>
+  <text x="1056" y="236" class="small">approve</text>
+  <path d="M920 142 C850 220, 720 322, 630 322" class="line"/>
+  <text x="790" y="270" class="small">veto: one replan</text>
+  <path d="M550 290 V206 C550 194, 550 186, 550 174" class="line"/>
+  <path d="M1015 174 C1015 425, 880 507, 855 507" class="line"/>
+  <text x="978" y="438" class="small">reject or budget exhausted</text>
+  <path d="M115 174 C115 507, 590 507, 695 507" class="line"/>
+  <text x="340" y="492" class="small">input guardrail rejection</text>
+</svg>
